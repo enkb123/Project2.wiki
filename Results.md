@@ -5,18 +5,25 @@ Average service time: 1084 cycles
 Average memory requirements: 200 kb
 ## OS:
 Time to complete: 0.126533 seconds / 126533000 nanoseconds
+
 ## First-Fit 10 MB:
 Time to complete: 0.168494 seconds / 168494000 nanoseconds
+
 ## Worst-Fit 10 MB:
 Time to complete: 0.162911 seconds / 162911000 nanoseconds
+
 ##First-Fit 5 MB:
 Time to complete: 0.169627 seconds / 169627000 nanoseconds
+
 ## Worst-Fit 5 MB:
 Time to complete: 0.158759 seconds / 158759000 nanoseconds
+
 ## First-Fit 1 MB:
 Time to complete: 0.166837 seconds / 166837000 nanoseconds
+
 ## Worst-Fit 1 MB:
 Time to complete: 0.170403 seconds / 170403000 nanoseconds
+
 ## Comparison:
 ![Seconds per method_](https://user-images.githubusercontent.com/60800120/167217931-6cc84a03-c001-4e86-9018-9643d11c7fb6.png)
 
