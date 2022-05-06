@@ -1,6 +1,7 @@
 # These results were obtained with a seed value of 13. 
 ## Processes:
 Average service time: 1084 cycles
+
 Average memory requirements: 200 kb
 ## OS:
 Time to complete: 0.126533 seconds / 126533000 nanoseconds
