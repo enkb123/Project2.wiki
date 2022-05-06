@@ -1,7 +1,7 @@
 ## Processes:
 To create the processes a process class was created that allowed for the creation of 50 separate process objects. Each of the 50 processes was assigned memory using a normal distribution, a mean of 200, and an standard deviation of 75. The sum of the memory assigned to each process is equal to 10,000. The service times of the processes were assigned randomly within a range of 200-2000. The service times were stored in two variables, one which is changed as the process runs, and one that stores the total number of cycles the process completes overall. Each process also has an integer ID.   
 ## Processors:
-To create the processors, a Processor class was created with the attributes hz, memory, proMap, and proArr. Hz and memory are integers that store the speed and the memory of the processor, respectively. proMap is a map that each of the four processors has that stores the location of every hole in the processor as a key and the size of that hole as the value of the key. proArr is an array with the number of slots that each of the processors has KB.  
+To create the memory, a Processor class was created with the attributes proMap, and proArr.  proMap is a map that each of the four processors has that stores the location of every hole in the processor as a key and the size of that hole as the value of the key. proArr is an array with the number of slots that each of the processors has KB.  
 
 ## Scenario 1:
 ### Handled by OS:
