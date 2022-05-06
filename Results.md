@@ -12,7 +12,7 @@ Time to complete: 0.168494 seconds / 168494000 nanoseconds
 ## Worst-Fit 10 MB:
 Time to complete: 0.162911 seconds / 162911000 nanoseconds
 
-##First-Fit 5 MB:
+## First-Fit 5 MB:
 Time to complete: 0.169627 seconds / 169627000 nanoseconds
 
 ## Worst-Fit 5 MB:
